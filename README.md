@@ -14,8 +14,8 @@ The task is **"converge on the correct label from a fixed candidate set"** — d
 classification or numeric scoring: the decision space is closed and the label MUST be one of the
 submitter's own candidates.
 
-- **Contract (Bradbury, chain 4221):** `DEPLOY_PENDING`
-- **Explorer:** https://explorer-bradbury.genlayer.com/contract/DEPLOY_PENDING
+- **Contract (Bradbury, chain 4221):** `0x4cE99Bb4E8fb17E5A0EDbfC7dB6485Ae9040c5a0`
+- **Explorer:** https://explorer-bradbury.genlayer.com/contract/0x4cE99Bb4E8fb17E5A0EDbfC7dB6485Ae9040c5a0
 
 ---
 
@@ -78,5 +78,5 @@ label is always a member of the candidate set (the shim's consensus returns the 
 genlayer deploy --contract contracts/label_consensus.py
 ```
 
-After deployment, replace every `DEPLOY_PENDING` token (here and in `.env.example`) with the deployed
+After deployment, replace every `0x4cE99Bb4E8fb17E5A0EDbfC7dB6485Ae9040c5a0` token (here and in `.env.example`) with the deployed
 contract address.
